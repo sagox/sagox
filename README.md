@@ -10,13 +10,13 @@ Building **zero-egress, local-first developer & AI-agent tools** in pure Rust, G
 
 ### Featured Open-Source Tools
 
-| Project | What It Does | Live WASM Playground | Install |
+| Project | What It Does | Browser WASM | Zero-Install (`npx` / `brew`) |
 |---|---|---|---|
-| **[`thinkxray`](https://github.com/sagox/thinkxray)** | Offline Rust CLI & local UI that audits Claude Code / Codex / Cursor / Gemini / Alma sessions for bloated MCP tool schemas (`mcp-audit`), `CLAUDE.md` token tax, prefix-cache drops, and 30-day session deletion. | [Try in Browser](https://sagox.github.io/thinkxray/) | `brew install sagox/tap/thinkxray` |
-| **[`readme-visual-skill`](https://github.com/sagox/readme-visual-skill)** | 703 KB zero-dependency Rust Agent Skill & MCP server — generates 58-ecosystem icon strips, interactive React TSX & `.drawio` architecture diagrams, git-diff HTML walkthroughs, and 100/100 READMEs. | [Try in Browser](https://sagox.github.io/readme-visual-skill/) | `brew install sagox/tap/readme-visual-skill` |
-| **[`devpad`](https://github.com/sagox/devpad)** | Zero-egress Go developer workbench — scrubs API keys, JWTs & DB passwords before LLM paste (`devpad redact`), generates Ed25519 keys, converts JSON to Go/TS/Schema, and decodes MCP/SSE traces offline. | [Try in Browser](https://sagox.github.io/devpad/) | `brew install sagox/tap/devpad` |
+| **[`thinkxray`](https://github.com/sagox/thinkxray)** | 958 KB offline Rust CLI & local UI that catches bloated MCP schemas (`mcp-audit`), `CLAUDE.md` token tax, prefix-cache drops & 30-day session deletion. | [Try in Browser](https://sagox.github.io/thinkxray/) | `npx thinkxray mcp-audit` · `brew install sagox/tap/thinkxray` |
+| **[`readme-visual-skill`](https://github.com/sagox/readme-visual-skill)** | 703 KB offline Rust Agent Skill & MCP server — generates 58-icon strips, React TSX / `.drawio` diagrams, git-diff walkthroughs & 100/100 READMEs. | [Try in Browser](https://sagox.github.io/readme-visual-skill/) | `npx readme-visual-skill` · `brew install sagox/tap/readme-visual-skill` |
+| **[`devpad`](https://github.com/sagox/devpad)** | 7.5 MB zero-egress Go workbench — scrubs API keys, JWTs & DB passwords before LLM paste (`redact`), generates Ed25519 keys & decodes MCP/SSE offline. | [Try in Browser](https://sagox.github.io/devpad/) | `npx @sagox/devpad` · `brew install sagox/tap/devpad` |
 | **[`planpeek`](https://github.com/sagox/planpeek)** | Offline SQL migration & `EXPLAIN ANALYZE` flamegraph/diff auditor for PostgreSQL, SQLite, and DuckDB — zero DB credentials required. | [Try in Browser](https://sagox.github.io/planpeek/) | `brew install sagox/tap/planpeek` |
 
 ---
 
-<sub>Follow launches on [Bluesky (`@sagoxx.bsky.social`)](https://bsky.app/profile/sagoxx.bsky.social) · Managed by [`sagox/oss-venture-studio`](https://github.com/sagox/oss-venture-studio).</sub>
+<sub>Launches & teardowns: [Bluesky (`@sagoxx.bsky.social`)](https://bsky.app/profile/sagoxx.bsky.social) · [Dev.to (`@sagox`)](https://dev.to/sagox) · Studio control plane: [`sagox/oss-venture-studio`](https://github.com/sagox/oss-venture-studio).</sub>
