@@ -12,6 +12,7 @@ Building **zero-egress, local-first developer & AI-agent tools** in pure Rust, G
 
 | Project | What It Does | Browser WASM | Zero-Install (`npx` / `brew`) |
 |---|---|---|---|
+| **[`honeyenv`](https://github.com/sagox/honeyenv)** | 447 KB zero-dep Rust CLI, `PreToolUse` hook & HTTP tarpit — plants HMAC-SHA256 decoy AWS/Anthropic/OpenAI/GitHub keys that catch prompt-injected coding agents & `wfx` bots red-handed. | [Attack Simulator](https://sagox.github.io/honeyenv/) | `npx honeyenv arm` · `brew install sagox/tap/honeyenv` |
 | **[`thinkxray`](https://github.com/sagox/thinkxray)** | 958 KB offline Rust CLI & local UI that catches bloated MCP schemas (`mcp-audit`), `CLAUDE.md` token tax, prefix-cache drops & 30-day session deletion. | [Try in Browser](https://sagox.github.io/thinkxray/) | `npx thinkxray mcp-audit` · `brew install sagox/tap/thinkxray` |
 | **[`readme-visual-skill`](https://github.com/sagox/readme-visual-skill)** | 703 KB offline Rust Agent Skill & MCP server — generates 58-icon strips, React TSX / `.drawio` diagrams, git-diff walkthroughs & 100/100 READMEs. | [Try in Browser](https://sagox.github.io/readme-visual-skill/) | `npx readme-visual-skill` · `brew install sagox/tap/readme-visual-skill` |
 | **[`devpad`](https://github.com/sagox/devpad)** | 7.5 MB zero-egress Go workbench — scrubs API keys, JWTs & DB passwords before LLM paste (`redact`), generates Ed25519 keys & decodes MCP/SSE offline. | [Try in Browser](https://sagox.github.io/devpad/) | `npx @sagox/devpad` · `brew install sagox/tap/devpad` |
